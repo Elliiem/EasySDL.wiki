@@ -1,0 +1,12 @@
+## Welcome to the EasySDL wiki!
+Here you can find all the documentation to EasySDL
+
+ 
+### What and Why
+My aim was to create a simple layer between you and SDL to make it simpler and add functionality not present in base SDL. I know many of the things I added can be achieved with other SDL libraries and my implementation isn't the best, but this is a hobby project whose main purpose was/is me learning computer graphics, at least some concepts. 
+
+## Datatypes
+
+## Functions
+
+## Window
