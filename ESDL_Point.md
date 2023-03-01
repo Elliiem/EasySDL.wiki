@@ -11,6 +11,6 @@ It is used to store the values of for example a ESDL_Tri or a ESDL_Poly you can 
 
 the constructor takes two arguments (int x, int y)
 #
-there also is ESDL_Polar_Point it is similar but used for polar coordinates 
+see also ESDL_Polar_Point it is similar but used for polar coordinates 
 
 [ESDL_POLAR_POINT]()
