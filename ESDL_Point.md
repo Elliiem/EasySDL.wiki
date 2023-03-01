@@ -13,4 +13,4 @@ the constructor takes two arguments (int x, int y)
 #
 See also: ESDL_Polar_Point -> similar but used for polar coordinates 
 
-[ESDL_Polar_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Point/ESDL_Polar_Point)
+[ESDL_Polar_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Polar_Point)
