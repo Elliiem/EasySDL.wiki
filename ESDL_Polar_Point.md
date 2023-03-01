@@ -13,6 +13,4 @@ the constructor takes two arguments (int deg, int r)
 #
 See also: 
 
-ESDL_Point -> the same for Cartesian points
-
 [ESDL_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Point)
