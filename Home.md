@@ -6,9 +6,9 @@ Here you can find all the documentation to EasySDL
 My aim was to create a simple layer between you and SDL to make it simpler and add functionality not present in base SDL. I know many of the things I added can be achieved with other SDL libraries and my implementation isn't the best, but this is a hobby project whose main purpose was/is me learning computer graphics, at least some concepts. 
 
 ## Datatypes
-[ESDL_Color](https://github.com/Elliiem/EasySDL/wiki/ESDL_Color)
-[ESDL_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Point)
-[ESDL_Polar_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Polar_Point)
+* [ESDL_Color](https://github.com/Elliiem/EasySDL/wiki/ESDL_Color)
+* [ESDL_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Point)
+* [ESDL_Polar_Point](https://github.com/Elliiem/EasySDL/wiki/ESDL_Polar_Point)
 ## Functions
 
 ## Window
