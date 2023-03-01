@@ -8,6 +8,8 @@ ESDL_Polar_Point can be used to store the radius and angle of a polar coordinate
 It will only be used internally to rotate a poly
 
 The degree will be limited to 360°
+
+the constructor takes two arguments (int deg, int r)
 #
 See also: ESDL_Point -> the same for Cartesian points
 
