@@ -5,8 +5,8 @@ ESDL_Point can be used to store x y coordinates.
 ### Fields
 * int x -> x coordinate
 * int y -> y coordinate
-#
-Constructor:
+
+### Constructor:
 * (int X, int Y)
 
 
