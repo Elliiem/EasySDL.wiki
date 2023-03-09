@@ -6,7 +6,6 @@ ESDL_Tri is used to store three Points
 * ESDL_Point p1 -> second point
 * ESDL_Point p2 -> third point
 * ESDL_Color color -> a color value (not used)
-#
 
 ### Constructors:
 * (int x0,int y0,int x1,int y1,int x2,int y2) 
