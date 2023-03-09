@@ -1,7 +1,7 @@
 ## ESDL_Tri
 ESDL_Tri is used to store three Points
 
-### Fields
+### Fields:
 * ESDL_Point p0 -> first point
 * ESDL_Point p1 -> second point
 * ESDL_Point p2 -> third point
