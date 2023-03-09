@@ -12,7 +12,7 @@ My aim was to create a simple layer between you and SDL to make it simpler and a
 * [ESDL_Tri](https://github.com/Elliiem/EasySDL/wiki/ESDL_Tri)
 * [ESDL_Index_Tri](https://github.com/Elliiem/EasySDL/wiki/ESDL_Index_Tri)
 * [ESDL_Vector](https://github.com/Elliiem/EasySDL/wiki/ESDL_Vector)
-* [ESDL_Poly]()
+* [ESDL_Poly](https://github.com/Elliiem/EasySDL/wiki/ESDL_Poly)
 ## Functions
 
 ## Window
