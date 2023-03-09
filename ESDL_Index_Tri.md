@@ -12,7 +12,7 @@ ESDL_Index_Tri is the same as a normal [ESDL_Tri](), exept it stores indexes in 
 * (Uint8 P0,Uint8 P1,Uint8 P2)
 #
 
-Its used internally to store connected points in a [ESDL_Poly]() (ESDL_Poly.tris).
+Its used internally to store connected points in a [ESDL_Poly]() (ESDL_Poly::tris).
 If you don't specify the color it will be randomly assigned.
 
 #
