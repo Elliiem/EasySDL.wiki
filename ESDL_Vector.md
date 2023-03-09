@@ -9,7 +9,7 @@ ESDL_Vector is for storing Vectors with floats as values could also be used for 
 * (float X,float Y)
 
 #
-Its only used as return value for the [ESDL_Poly.GetForward]() function.
+Its only used as return value for the [ESDL_Poly::GetForward]() function.
 #
 See also:
 
