@@ -1,4 +1,3 @@
-## ESDL_Poly
 ESDL_Poly stores and handles data for polygons. It's main functionality is to triangulate Polygons and store the relevant data to draw these.
 #
 
