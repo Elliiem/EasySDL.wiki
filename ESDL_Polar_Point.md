@@ -1,4 +1,3 @@
-## ESDL_Polar_Point
 ESDL_Polar_Point can be used to store the radius and angle of a polar coordinate
 
 ### Fields:
