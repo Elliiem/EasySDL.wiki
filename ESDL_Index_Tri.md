@@ -1,4 +1,3 @@
-## ESDL_Index_Tri
 ESDL_Index_Tri is the same as a normal [ESDL_Tri](), exept it stores indexes in a point list.
 
 ### Fields:
