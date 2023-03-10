@@ -1,5 +1,3 @@
-## ESDL_Color
-
 ESDL_Color is basically a SDL_Color its just exist for the names sake. 
 
 ### Fields:
