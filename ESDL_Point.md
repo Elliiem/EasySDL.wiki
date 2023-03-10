@@ -1,5 +1,3 @@
-## ESDL_Point
-
 ESDL_Point can be used to store x y coordinates.
 
 ### Fields:
