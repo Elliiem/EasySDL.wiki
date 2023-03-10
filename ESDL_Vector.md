@@ -1,4 +1,3 @@
-## ESDL_Vector
 ESDL_Vector is for storing Vectors with floats as values could also be used for points with floating Point precision.
 #
 ### Fields:
