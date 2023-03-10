@@ -1,4 +1,3 @@
-## ESDL_Tri
 ESDL_Tri is used to store three Points
 
 ### Fields:
