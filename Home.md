@@ -13,7 +13,7 @@ You only need to do 3 things to setup ESDL
 
 Then you can use ESDL with the header
 
-Your main function will need look something like this:
+Your main function will need to look something like this:
 
 ![](https://github.com/Elliiem/Images/blob/main/image.png)
 
